@@ -550,3 +550,8 @@ em,.lead em,.hp-head em,.display em{font-family:inherit;font-weight:inherit;font
 @keyframes bkSpin{to{transform:rotate(360deg)}}
 .bk.failed .bk-fail{display:grid;pointer-events:auto;text-align:center;color:var(--mute);align-content:center;gap:6px}
 .bk-fail a{color:#8fdccf;text-decoration:underline}
+
+/* hero: left side blended to 70% dark */
+.hero-shade{background:linear-gradient(90deg,rgba(4,4,5,.7) 0%,rgba(4,4,5,.7) 36%,rgba(4,4,5,.35) 62%,rgba(4,4,5,0) 85%),linear-gradient(0deg,rgba(4,4,5,.9) 0%,transparent 34%),linear-gradient(180deg,rgba(4,4,5,.6),transparent 20%)}
+.hero-panel{background:none!important;border-color:transparent!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.hero-panel::before,.hero-panel::after{display:none!important}

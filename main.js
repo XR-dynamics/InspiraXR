@@ -15,30 +15,18 @@ const CONFIG = {
 /* -------------------------------------------------------------- CATEGORIES
    Replace any image by dropping a new file at the same path in assets/img. */
 const CATEGORIES = [
-  { id: "architecture", no: "01", name: "Architecture & Design", short: "Experience design before it becomes reality.", image: "assets/img/cat-architecture.webp",
-    headline: "Experience Design Before It Becomes Reality.",
-    desc: "Transform architectural concepts into immersive environments where clients can explore, interact with, and experience spaces before construction begins.",
-    services: ["Immersive architectural walkthroughs", "Interactive interior design visualization", "Real-time material and texture customization", "Virtual design reviews", "Architectural concept presentations", "Interactive building visualization", "VR and MR design experiences", "3D spatial visualization"] },
-  { id: "real-estate", no: "02", name: "Real Estate & Property", short: "Explore tomorrow's spaces, today.", image: "assets/img/cat-realestate.webp",
-    headline: "Explore Tomorrow's Spaces, Today.",
-    desc: "Experience properties before they are built. InspiraXR helps developers, agencies, and buyers explore residential and commercial environments through interactive immersive property experiences.",
-    services: ["Virtual property tours", "Off-plan real estate visualization", "Interactive apartment walkthroughs", "Residential development experiences", "Commercial property visualization", "Virtual property showrooms", "Interactive floor plans", "Real-time property customization"] },
-  { id: "museums", no: "03", name: "Museums & Cultural Heritage", short: "Bringing history, art and culture to life.", image: "assets/img/cat-museums.webp",
-    headline: "Bringing History, Art, and Culture to Life.",
-    desc: "Transform museums and cultural spaces into immersive journeys where visitors can explore history, interact with digital exhibits, and experience stories beyond traditional displays.",
-    services: ["Immersive museum exhibitions", "Virtual museums and galleries", "Historical environment reconstruction", "Interactive cultural storytelling", "Digital heritage preservation experiences", "AR-enhanced exhibitions", "Interactive historical artifacts", "Immersive educational installations"] },
-  { id: "education", no: "04", name: "Education & Training", short: "Learning beyond the classroom.", image: "assets/img/cat-education.webp",
-    headline: "Learning Beyond the Classroom.",
-    desc: "Transform traditional learning into engaging immersive experiences that allow students and professionals to explore, interact, practice, and understand complex concepts through experiential learning.",
-    services: ["Immersive virtual classrooms", "Interactive 3D educational content", "Virtual science and history lessons", "Educational VR experiences", "Virtual field trips", "Collaborative learning environments", "Professional soft-skills training", "Interactive onboarding and learning experiences", "Educational simulations", "Immersive learning laboratories"] },
-  { id: "tourism", no: "05", name: "Tourism & Hospitality", short: "Discover places beyond boundaries.", image: "assets/img/cat-tourism.webp",
-    headline: "Discover Places Beyond Boundaries.",
-    desc: "Enable travelers and guests to experience destinations, cultural landmarks, hotels, and resorts through immersive digital journeys before arriving in person.",
-    services: ["Virtual tourism experiences", "Interactive destination previews", "Hotel and resort walkthroughs", "Virtual heritage tours", "Immersive travel storytelling", "Interactive city exploration", "Hospitality visualization", "Virtual event venue tours"] },
-  { id: "entertainment", no: "06", name: "Entertainment & Immersive Experiences", short: "Step inside the extraordinary.", image: "assets/img/cat-entertainment.webp",
-    headline: "Step Inside the Extraordinary.",
-    desc: "Create memorable interactive worlds that transform storytelling, exhibitions, events, and entertainment into experiences audiences can explore and influence.",
-    services: ["Immersive digital exhibitions", "Interactive art installations", "Location-based immersive experiences", "Virtual entertainment environments", "Interactive storytelling", "Immersive brand activations", "Virtual events and exhibitions", "Mixed-reality experiences", "Interactive projection experiences"] }
+  { id: "training", no: "01", name: "Training", short: "Practise tasks and procedures in VR, as often as needed.", image: "assets/img/cat-education.webp",
+    headline: "Practise tasks and procedures in VR.",
+    desc: "VR environments where people practise tasks and procedures, repeat them as often as needed, and see how they did.",
+    services: ["Procedure training", "Onboarding", "Safety practice", "Soft-skills training"] },
+  { id: "education", no: "02", name: "Education", short: "Interactive 3D spaces where students learn by doing.", image: "assets/img/cat-museums.webp",
+    headline: "Interactive 3D spaces for teaching.",
+    desc: "Students explore places, take things apart and learn by doing.",
+    services: ["Virtual classrooms", "Interactive 3D lessons", "Virtual field trips", "Educational simulations"] },
+  { id: "architecture", no: "03", name: "Architectural visualization", short: "Walk through a design at full scale and change it live.", image: "assets/img/cat-architecture.webp",
+    headline: "Walk through a design at full scale.",
+    desc: "Change finishes, furniture and lighting live in the meeting.",
+    services: ["Immersive walkthroughs", "Real-time material changes", "Virtual design reviews", "Interactive interiors"] }
 ];
 
 /* ---------------------------------------------------------------- PROJECTS
@@ -46,14 +34,12 @@ const CATEGORIES = [
 const PROJECTS = [
   { id: "p1", t: "Cantilevered Retreat at Dusk", cat: "architecture", img: "assets/img/cat-architecture.webp", d: "A glass and walnut pavilion above an infinity pool, explored at blue hour.", tech: ["VR walkthrough", "Real-time lighting", "Unreal Engine"] },
   { id: "p2", t: "Wireframe to Walkthrough", cat: "architecture", img: "assets/img/proj-wireframe.webp", d: "A design review that starts as a line drawing and ends inside the space.", tech: ["Mixed reality", "3D spatial visualization", "Design review"] },
-  { id: "p3", t: "Penthouse at Sunset", cat: "real-estate", img: "assets/img/cat-realestate.webp", d: "A skyline penthouse shown to buyers before it is built.", tech: ["Off-plan visualization", "VR property tour", "Real-time customization"] },
-  { id: "p4", t: "Concrete & Walnut Residence", cat: "real-estate", img: "assets/img/concrete-walnut.webp", d: "A double-height living space with a floating staircase, finished and ready to walk through.", tech: ["Interactive 3D", "Material swapping", "Web viewer"] },
-  { id: "p5", t: "Stone Wonders Gallery", cat: "museums", img: "assets/img/cat-museums.webp", d: "Ancient artefacts and projected landscapes in a single immersive hall.", tech: ["AR-enhanced exhibition", "Interactive storytelling"] },
+  { id: "p3", t: "Penthouse at Sunset", cat: "architecture", img: "assets/img/cat-realestate.webp", d: "A skyline penthouse shown to buyers before it is built.", tech: ["Off-plan visualization", "VR property tour", "Real-time customization"] },
+  { id: "p4", t: "Concrete & Walnut Residence", cat: "architecture", img: "assets/img/concrete-walnut.webp", d: "A double-height living space with a floating staircase, finished and ready to walk through.", tech: ["Interactive 3D", "Material swapping", "Web viewer"] },
+  { id: "p5", t: "Stone Wonders Gallery", cat: "education", img: "assets/img/cat-museums.webp", d: "Ancient artefacts and projected landscapes in a single immersive hall.", tech: ["AR-enhanced exhibition", "Interactive storytelling"] },
   { id: "p6", t: "Classroom of the Future", cat: "education", img: "assets/img/cat-education.webp", d: "A classroom where a hologram of the Earth becomes the lesson.", tech: ["Virtual classroom", "Mixed reality", "Collaborative learning"] },
-  { id: "p7", t: "Coastal Sunset Retreat", cat: "tourism", img: "assets/img/cat-tourism.webp", d: "A hotel terrace and infinity pool previewed before the guest arrives.", tech: ["Destination preview", "Hospitality visualization", "VR"] },
-  { id: "p8", t: "Blue Wave Exhibition Hall", cat: "entertainment", img: "assets/img/cat-entertainment.webp", d: "A curved immersive hall where light and visitors share the floor.", tech: ["Immersive installation", "Real-time visuals", "Projection"] }
 ];
-const FILTERS = [["all", "All Projects"], ["architecture", "Architecture"], ["real-estate", "Real Estate"], ["museums", "Museums"], ["education", "Education"], ["tourism", "Tourism"], ["entertainment", "Entertainment"]];
+const FILTERS = [["all", "All Projects"], ["architecture", "Architectural visualization"], ["education", "Education"]];
 
 const TECH = [
   ["Virtual Reality (VR)", "Fully immersive digital environments."],
@@ -130,6 +116,7 @@ const ICONS = {
   "tourism": '<path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/>',
   "entertainment": '<path d="M12 3l2.300 5.700L20 11l-5.700 2.300L12 19l-2.300-5.700L4 11l5.700-2.300z"/>'
 };
+ICONS.training = ICONS.training || ICONS.education;
 const ico = id => `<svg class="mi" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[id] || ""}</svg>`;
 const renderMenu = () => {
   menu.innerHTML = `<div class="mm"><div class="mm-main"><h4>${t("Experiences")}</h4><div class="mm-grid">${

@@ -381,3 +381,23 @@ $$(".display,.hp-head,.approach-title").forEach(el => liveIO.observe(el));
 new MutationObserver(() => $$(".approach-title:not(.lv)").forEach(el => { el.classList.add("lv"); liveIO.observe(el); })).observe($("#approach"), { childList: true });
 
 renderAll(); booted = true; route();
+
+/* ------------------------------------------------- featured project videos */
+{
+  const lb = document.getElementById("fpLb"), v = document.getElementById("fpLbVid"), x = document.getElementById("fpLbClose");
+  let last = null;
+  const open = (src, el) => {
+    last = el; v.src = src; lb.hidden = false; document.body.style.overflow = "hidden";
+    v.muted = false; v.play().catch(() => { v.muted = true; v.play().catch(() => {}); }); x.focus();
+  };
+  const close = () => {
+    v.pause(); v.removeAttribute("src"); v.load(); lb.hidden = true; document.body.style.overflow = ""; last?.focus();
+  };
+  document.querySelectorAll("[data-video]").forEach(el => {
+    el.addEventListener("click", () => open(el.dataset.video, el));
+    if (el.tagName !== "BUTTON") el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(el.dataset.video, el); } });
+  });
+  x.addEventListener("click", close);
+  lb.addEventListener("click", e => { if (e.target === lb) close(); });
+  addEventListener("keydown", e => { if (e.key === "Escape" && !lb.hidden) close(); });
+}

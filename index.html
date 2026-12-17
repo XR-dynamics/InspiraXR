@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>InspiraXR | Immersive training lab for education and architecture</title>
-<meta name="description" content="InspiraXR is an immersive experience studio. We turn spaces, stories and ideas into VR, AR, MR and interactive 3D experiences for architecture, real estate, museums, education, tourism and entertainment.">
+<meta name="description" content="InspiraXR builds enterprise XR: engineering designs, products and spaces turned into photorealistic, interactive, physics-driven experiences for design review, training and sales.">
 <meta name="theme-color" content="#08090B">
 <meta property="og:type" content="website">
 <meta property="og:title" content="InspiraXR — The Next Dimension of Immersive Experience">
@@ -13,8 +13,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/img/favicon.png"><link rel="apple-touch-icon" href="assets/img/favicon.png">
 <link rel="preload" href="assets/fonts/manrope-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/img/hero-poster.jpg" fetchpriority="high">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="preload" as="image" href="assets/img/hero-d-poster.jpg" fetchpriority="high">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <div class="ambient" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
@@ -31,7 +31,7 @@
 <!-- ============ HEADER ============ -->
 <header class="site-header" id="siteHeader">
   <a class="brand" href="#top" aria-label="InspiraXR, home">
-    <img class="brand-mark" src="assets/img/logo-mark.webp" alt="" width="36" height="40"><img class="brand-word" src="assets/img/logo-word.webp" alt="InspiraXR" width="120" height="26">
+    <img class="brand-mark" src="assets/img/logo-mark-white.webp" alt="" width="36" height="40"><img class="brand-word" src="assets/img/logo-word-white.webp" alt="InspiraXR" width="120" height="26">
   </a>
   <nav class="nav" id="nav" aria-label="Main">
     <a href="#top" data-t>Home</a>
@@ -40,7 +40,7 @@
         <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
       <div class="menu" id="expMenu" role="menu"></div>
     </div>
-    <a href="#projects" data-t>Projects</a>
+    <a href="#featured" data-t>Projects</a>
     <a href="#about" data-t>About</a>
     <a href="#contact" data-t>Contact</a>
     <button class="nav-brochure" type="button" data-brochure><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10.2 5.3 7.6 5 4 5v12.5c3.6 0 6.2.3 8 1.5 1.8-1.2 4.4-1.5 8-1.5V5c-3.6 0-6.2.3-8 1.5zM12 6.5V19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span data-t>View brochure</span></button>
@@ -55,23 +55,22 @@
 <main id="main">
 <!-- ============ HERO ============ -->
 <section class="hero" id="top">
-  <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets/img/hero-poster.jpg" aria-hidden="true" tabindex="-1">
-    <source src="assets/video/hero-b-720.mp4" type="video/mp4" media="(max-width: 900px)">
-    <source src="assets/video/hero-b.mp4" type="video/mp4">
+  <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets/img/hero-d-poster.jpg" aria-hidden="true" tabindex="-1">
+    <source src="assets/video/hero-d-720.mp4" type="video/mp4" media="(max-width: 900px)">
+    <source src="assets/video/hero-d.mp4" type="video/mp4">
   </video>
   <div class="hero-shade"></div>
   <div class="hero-flare" aria-hidden="true"></div>
   <div class="hero-stage wrap">
     <div class="hero-panel" id="heroPanel">
-      <h1 class="sr-only" data-t>InspiraXR: The Next Dimension of Immersive Experience</h1>
-      <div class="st st-logo" data-at="0.2"><div><img class="hp-logo" src="assets/img/logo-full.webp" alt="InspiraXR" width="771" height="600"></div></div>
-      <div class="st" data-at="1.5"><div><p class="eyebrow" data-t>Immersive training lab</p></div></div>
-      <div class="st" data-at="2.5"><div><p class="hp-head" aria-hidden="true" data-t>Training, education and <em>architectural visualization</em> in VR.</p></div></div>
-      <div class="st" data-at="4.3"><div><p class="hp-lede" data-t>We build 3D environments you walk into. Teams practise procedures, students learn by handling things, and clients stand inside a building before it exists. We use AI in how we design and build them.</p></div></div>
-      <div class="st" data-at="7.5"><div class="hero-actions">
-        <a class="btn solid" href="#experiences"><span data-t>What we do</span> <svg width="18" height="18"><use href="#arrow"/></svg></a>
-        <a class="btn ghost" href="#projects" data-t>Discover Our Work</a>
-        <button class="btn ghost brochure-open" type="button" data-brochure><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10.2 5.3 7.6 5 4 5v12.5c3.6 0 6.2.3 8 1.5 1.8-1.2 4.4-1.5 8-1.5V5c-3.6 0-6.2.3-8 1.5zM12 6.5V19" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg><span data-t>View brochure</span></button>
+      <div class="st" data-at="0.2"><div><div class="hp-lock"><img class="m" src="assets/img/logo-mark-white.webp" alt="" width="139" height="160"><img class="w" src="assets/img/logo-word-white.webp" alt="InspiraXR" width="306" height="64"></div></div></div>
+      <div class="st" data-at="0.6"><div><p class="hp-eb" data-t>Enterprise XR Solutions</p></div></div>
+      <div class="st" data-at="1.0"><div><h1 class="hp-h1" data-t>Experience Tomorrow.<br>Engineer It Today.</h1></div></div>
+      <div class="st" data-at="1.7"><div><p class="hp-lede" data-t>InspiraXR transforms engineering designs, products and physical environments into photorealistic, interactive and physics-driven immersive experiences.</p><p class="hp-lede" data-t>From blueprint to reality, we help enterprises design smarter, validate earlier, train better and sell more effectively.</p></div></div>
+      <div class="st" data-at="2.4"><div class="hero-actions">
+        <a class="hbtn s" href="#experiences" data-t>Explore Our Solutions</a>
+        <a class="hbtn o" href="#contact" data-t>Request a Demo</a>
+        <button class="hbtn o" type="button" data-brochure data-t>View brochure</button>
       </div></div>
     </div>
   </div>
@@ -151,6 +150,39 @@
   <div class="tech-grid" id="techGrid"></div>
 </section>
 
+<!-- ============ FEATURED PROJECTS ============ -->
+<section class="fp wrap" id="featured">
+  <div class="sec-head">
+    <p class="eyebrow rv" data-t>Featured projects</p>
+    <h2 class="display rv" data-t>Recent <em>work</em>.</h2>
+    <p class="lead rv" data-t>Both projects run live in Unreal Engine 5. Press View project to watch a recording of the software.</p>
+  </div>
+
+  <div class="fp-row rv">
+    <div class="fp-media" role="button" tabindex="0" data-video="assets/video/glass-residence-720.mp4" aria-label="Play The Glass Residence video"><img src="assets/img/glass-pool.webp" alt="Infinity pool terrace of The Glass Residence overlooking the sea" loading="lazy" width="1600" height="787"><span class="fp-play"><svg width="22" height="22" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg></span></div>
+    <div class="fp-txt">
+      <p class="fp-tag" data-t>Architecture &amp; real estate</p>
+      <h3 data-t>The Glass Residence</h3>
+      <p data-t>An interactive walkthrough of a seafront villa. Move room by room from the floor plan, switch the lights from day to night, open doors, pull curtains and pick up objects.</p>
+      <ul><li data-t>Floor-plan navigation</li><li data-t>Lighting control by room</li><li data-t>Desktop and VR</li></ul>
+      <button class="hbtn s" type="button" data-video="assets/video/glass-residence-720.mp4"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span data-t>View project</span></button>
+    </div>
+  </div>
+  <div class="fp-thumbs rv"><img src="assets/img/glass-living.webp" alt="Double-height living room with sea view" loading="lazy"><img src="assets/img/glass-plan.webp" alt="Ground-floor plan used to move between rooms" loading="lazy"><img src="assets/img/glass-night.webp" alt="Dining area at night with the lighting panel open" loading="lazy"></div>
+
+  <div class="fp-row r rv">
+    <div class="fp-media" role="button" tabindex="0" data-video="assets/video/yacht-720.mp4" aria-label="Play the InspiraXR Yacht video"><img src="assets/img/yacht-5.webp" alt="InspiraXR logo on the yacht's gloss-black hull" loading="lazy" width="1600" height="900"><span class="fp-play"><svg width="22" height="22" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg></span></div>
+    <div class="fp-txt">
+      <p class="fp-tag" data-t>Maritime &amp; yachting</p>
+      <h3 data-t>InspiraXR Yacht</h3>
+      <p data-t>A luxury yacht you drive on a live ocean, with hull physics, a gyroscopic stabiliser, a glass-cockpit helm and a walkable interior. VR helm on Meta Quest.</p>
+      <ul><li data-t>Real-time ocean physics</li><li data-t>Interior and cinematic tours</li><li data-t>Desktop and VR</li></ul>
+      <button class="hbtn s" type="button" data-video="assets/video/yacht-720.mp4"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span data-t>View project</span></button>
+    </div>
+  </div>
+  <div class="fp-thumbs rv"><img src="assets/img/yacht-1.webp" alt="Aerial view of the yacht underway" loading="lazy"><img src="assets/img/yacht-3.webp" alt="Yacht salon with white leather sofa" loading="lazy"><img src="assets/img/yacht-6.webp" alt="Flybridge seating on teak deck" loading="lazy"></div>
+</section>
+
 <!-- ============ PROJECTS ============ -->
 <section class="projects wrap" id="projects">
   <div class="sec-head">
@@ -209,7 +241,7 @@
 
 <footer class="footer">
   <div class="wrap foot-in">
-    <a class="brand" href="#top" aria-label="InspiraXR, back to top"><img class="brand-mark" src="assets/img/logo-mark.webp" alt="" width="36" height="40"><img class="brand-word" src="assets/img/logo-word.webp" alt="InspiraXR" width="120" height="26"></a>
+    <a class="brand" href="#top" aria-label="InspiraXR, back to top"><img class="brand-mark" src="assets/img/logo-mark-white.webp" alt="" width="36" height="40"><img class="brand-word" src="assets/img/logo-word-white.webp" alt="InspiraXR" width="120" height="26"></a>
     <p data-t>Immersive training, education and architectural visualization.</p>
     <p class="fine"><button class="foot-brochure" type="button" data-brochure data-t>View brochure</button> · <span data-t>© 2026 InspiraXR. All rights reserved.</span></p>
   </div>
@@ -231,6 +263,12 @@
   <div class="lb-in" id="lbIn"></div>
 </div>
 
+<!-- ============ PROJECT VIDEO PLAYER ============ -->
+<div class="fp-lb" id="fpLb" role="dialog" aria-modal="true" aria-label="Project video" hidden>
+  <button class="fp-x" id="fpLbClose" type="button" aria-label="Close video"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  <video id="fpLbVid" controls playsinline preload="none"></video>
+</div>
+
 <!-- ============ BROCHURE (page-flip reader) ============ -->
 <div class="bk" id="bk" role="dialog" aria-modal="true" aria-label="InspiraXR brochure" hidden>
   <div class="bk-bar">
@@ -245,7 +283,7 @@
   </div>
 </div>
 
-<script type="module" src="main.js?v=2"></script>
+<script type="module" src="main.js?v=3"></script>
 <script type="module" src="brochure.js"></script>
 </body>
 </html>

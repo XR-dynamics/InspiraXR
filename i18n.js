@@ -1,6 +1,20 @@
 /* Spanish translations. Keys are the English strings used on the page.
    To fix a translation, edit the value. To add a language, copy this object. */
 export const ES = {
+/* Dec 2026 face-lift */
+"Enterprise XR Solutions": "Soluciones XR para empresas",
+"Experience Tomorrow.<br>Engineer It Today.": "Vive el mañana.<br>Diséñalo hoy.",
+"InspiraXR transforms engineering designs, products and physical environments into photorealistic, interactive and physics-driven immersive experiences.": "InspiraXR convierte diseños de ingeniería, productos y espacios físicos en experiencias inmersivas fotorrealistas, interactivas y con física real.",
+"From blueprint to reality, we help enterprises design smarter, validate earlier, train better and sell more effectively.": "Del plano a la realidad: ayudamos a las empresas a diseñar mejor, validar antes, formar mejor y vender con más eficacia.",
+"Explore Our Solutions": "Explora nuestras soluciones", "Request a Demo": "Solicita una demo",
+"Featured projects": "Proyectos destacados", "Recent <em>work</em>.": "Trabajo <em>reciente</em>.",
+"Both projects run live in Unreal Engine 5. Press View project to watch a recording of the software.": "Ambos proyectos funcionan en tiempo real en Unreal Engine 5. Pulsa Ver proyecto para ver una grabación del software.",
+"Architecture &amp; real estate": "Arquitectura e inmobiliaria", "Maritime &amp; yachting": "Náutica y yates",
+"The Glass Residence": "The Glass Residence", "InspiraXR Yacht": "InspiraXR Yacht", "View project": "Ver proyecto",
+"An interactive walkthrough of a seafront villa. Move room by room from the floor plan, switch the lights from day to night, open doors, pull curtains and pick up objects.": "Un recorrido interactivo por una villa frente al mar. Muévete estancia a estancia desde el plano, cambia la luz del día a la noche, abre puertas, corre cortinas y coge objetos.",
+"Floor-plan navigation": "Navegación desde el plano", "Lighting control by room": "Control de iluminación por estancia", "Desktop and VR": "Escritorio y RV",
+"A luxury yacht you drive on a live ocean, with hull physics, a gyroscopic stabiliser, a glass-cockpit helm and a walkable interior. VR helm on Meta Quest.": "Un yate de lujo que conduces sobre un océano en tiempo real, con física del casco, estabilizador giroscópico, puente de mando digital e interior recorrible. Timón en RV con Meta Quest.",
+"Real-time ocean physics": "Física oceánica en tiempo real", "Interior and cinematic tours": "Recorridos interiores y cinemáticos",
 /* nav + header */
 "Skip to main content": "Saltar al contenido principal",
 "Explore": "Explorar", "Home": "Inicio", "Experiences": "Experiencias", "Projects": "Proyectos", "About": "Nosotros", "Contact": "Contacto",

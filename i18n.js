@@ -10,7 +10,7 @@ export const ES = {
 "Featured projects": "Proyectos destacados", "Recent <em>work</em>.": "Trabajo <em>reciente</em>.",
 "Both projects run live in Unreal Engine 5. Press View project to watch a recording of the software.": "Ambos proyectos funcionan en tiempo real en Unreal Engine 5. Pulsa Ver proyecto para ver una grabación del software.",
 "Architecture &amp; real estate": "Arquitectura e inmobiliaria", "Maritime &amp; yachting": "Náutica y yates",
-"The Glass Residence": "The Glass Residence", "InspiraXR Yacht": "InspiraXR Yacht", "View project": "Ver proyecto",
+"The Glass Residence": "The Glass Residence", "InspiraXR Yacht": "InspiraXR Yacht", "View project": "Ver proyecto", "Yacht": "Yate", "Yacht page": "Página del yate",
 "An interactive walkthrough of a seafront villa. Move room by room from the floor plan, switch the lights from day to night, open doors, pull curtains and pick up objects.": "Un recorrido interactivo por una villa frente al mar. Muévete estancia a estancia desde el plano, cambia la luz del día a la noche, abre puertas, corre cortinas y coge objetos.",
 "Floor-plan navigation": "Navegación desde el plano", "Lighting control by room": "Control de iluminación por estancia", "Desktop and VR": "Escritorio y RV",
 "A luxury yacht you drive on a live ocean, with hull physics, a gyroscopic stabiliser, a glass-cockpit helm and a walkable interior. VR helm on Meta Quest.": "Un yate de lujo que conduces sobre un océano en tiempo real, con física del casco, estabilizador giroscópico, puente de mando digital e interior recorrible. Timón en RV con Meta Quest.",

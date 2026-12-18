@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InspiraXR Yacht | Immersive yacht experiences in real time and VR</title>
+<meta name="description" content="InspiraXR rebuilds your yacht from plans or CAD as a real-time Unreal Engine 5 experience. Clients drive it on a simulated ocean, walk its interior, change its finishes and take the helm in VR on Meta Quest.">
+<meta name="theme-color" content="#08090B">
+<link rel="canonical" href="https://inspiraxr.com/yacht.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://inspiraxr.com/yacht.html">
+<meta property="og:title" content="InspiraXR Yacht | Immersive yacht experiences">
+<meta property="og:description" content="A drivable luxury yacht on a living ocean: real physics, a gyroscopic stabiliser, a walkable interior and a VR helm on Meta Quest.">
+<meta property="og:image" content="https://inspiraxr.com/assets/img/yacht-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/favicon.png"><link rel="apple-touch-icon" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/manrope-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/yacht-hero-poster.jpg" fetchpriority="high">
+<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="yacht.css?v=1">
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body class="yacht">
+<div class="ambient" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip" href="#main" data-t>Skip to main content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="index.html" aria-label="InspiraXR, home">
+    <img class="brand-mark" src="assets/img/logo-mark-white.webp" alt="" width="36" height="40"><img class="brand-word" src="assets/img/logo-word-white.webp" alt="InspiraXR" width="120" height="26">
+  </a>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html" data-t>Home</a>
+    <a href="#software" data-t>Software</a>
+    <a href="#simulation" data-t>Simulation</a>
+    <a href="#interior" data-t>Interior and VR</a>
+    <a href="#services" data-t>Services</a>
+    <a href="#contact" data-t>Contact</a>
+  </nav>
+  <div class="head-right">
+    <div class="lang" role="group" aria-label="Language" id="lang"><button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button><button type="button" data-lang="es" aria-pressed="false" lang="es">ES</button></div>
+    <a class="head-cta" href="#contact" data-t>Request a Demo</a>
+  </div>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="y-hero" id="top">
+  <video class="y-hero-video" id="yHeroVideo" autoplay muted loop playsinline preload="auto" poster="assets/img/yacht-hero-poster.jpg" aria-hidden="true" tabindex="-1">
+    <source src="assets/video/yacht-hero-720.mp4" type="video/mp4" media="(max-width: 900px)">
+    <source src="assets/video/yacht-hero.mp4" type="video/mp4">
+  </video>
+  <div class="y-hero-shade"></div>
+  <div class="wrap y-hero-in">
+    <div class="y-hero-copy">
+      <p class="y-eb" data-t>InspiraXR Yacht · Unreal Engine 5</p>
+      <h1 data-t>Immersive yacht experiences</h1>
+      <p class="y-lede" data-t>We rebuild your yacht from plans or CAD as a real-time experience. Clients drive it on a simulated ocean, walk its interior, change its finishes and take the helm in VR on Meta Quest, before the yacht is built.</p>
+      <div class="y-actions">
+        <button class="hbtn s" type="button" data-video="assets/video/yacht-720.mp4"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span data-t>Watch the software</span></button>
+        <a class="hbtn o" href="#contact" data-t>Request a Demo</a>
+        <a class="hbtn o" href="assets/brochure/InspiraXR_Yacht_Brochure.pdf" download data-t>Download brochure</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FACTS ============ -->
+<section class="y-facts wrap rv" aria-label="Key facts">
+  <div><b>25.3 m</b><span data-t>flybridge yacht in the demo</span></div>
+  <div><b>UE5</b><span data-t>runs live, not pre-rendered</span></div>
+  <div><b>Meta Quest</b><span data-t>VR helm with Link or Air Link</span></div>
+  <div><b data-t>Desktop</b><span data-t>keyboard controls</span></div>
+</section>
+
+<!-- ============ SOFTWARE ============ -->
+<section class="y-sec wrap" id="software">
+  <div class="y-split">
+    <div>
+      <p class="eyebrow rv" data-t>The software</p>
+      <h2 class="y-h2 rv" data-t>A drivable yacht, running live.</h2>
+      <p class="y-p rv" data-t>The InspiraXR Yacht application is built in Unreal Engine 5. Every frame is rendered live while you drive. The yacht is a true rigid body on a simulated sea, not a recorded animation, so the hull, the water and the instruments respond to what you do.</p>
+      <p class="y-p rv" data-t>Run it on a desktop with keyboard controls, show it on a showroom screen, or put on a Meta Quest and sit at the helm.</p>
+    </div>
+    <ul class="y-points rv">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V8l8-5 8 5v12M9 20v-6h6v6"/></svg><div><h3 data-t>Built from your plans or CAD</h3><p data-t>Your yacht, not a generic model.</p></div></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0M2 15c2.500-2 4.500-2 7 0s4.500 2 7 0 4.500-2 6 0"/></svg><div><h3 data-t>Live ocean and yacht physics</h3><p data-t>Buoyancy, drag, thrust, rudder and wind.</p></div></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><div><h3 data-t>One overview panel</h3><p data-t>Cameras, options and every system in one place.</p></div></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13a4 4 0 014-4h10a4 4 0 014 4v2a2 2 0 01-2 2h-2.500l-1.500-2h-6l-1.500 2H5a2 2 0 01-2-2z"/></svg><div><h3 data-t>Desktop and VR in one application</h3><p data-t>Switch to VR mode with the V key.</p></div></li>
+    </ul>
+  </div>
+
+  <figure class="y-film rv">
+    <button class="y-film-btn" type="button" data-video="assets/video/yacht-720.mp4" aria-label="Play the software film">
+      <img src="assets/img/yacht-film-poster.jpg" alt="The InspiraXR Yacht software running, with the yacht cruising on the open sea" loading="lazy" width="1280" height="720">
+      <span class="fp-play"><svg width="22" height="22" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg></span>
+    </button>
+    <figcaption class="y-cap" data-t>Software film, 90 seconds: driving, the overview panel, the tours and the hull.</figcaption>
+  </figure>
+</section>
+
+<!-- ============ HOW WE BUILD IT ============ -->
+<section class="y-sec wrap" id="build">
+  <div class="y-head">
+    <p class="eyebrow rv" data-t>How we build it</p>
+    <h2 class="y-h2 rv" data-t>From plans to a yacht you can drive.</h2>
+    <p class="y-p rv" data-t>Four stages, from your drawings to a build you can run on a PC, in a showroom or in VR.</p>
+  </div>
+  <ol class="y-steps">
+    <li class="rv"><img src="assets/img/yacht-step-plans.webp" alt="Side and top view blueprint of a flybridge yacht" loading="lazy" width="300" height="270"><i>01</i><h3 data-t>Plans and CAD</h3><p data-t>You send your plans or CAD model. We check what is needed for the hull, the interior and the systems.</p></li>
+    <li class="rv"><img src="assets/img/yacht-step-model.webp" alt="Wireframe 3D model of the yacht" loading="lazy" width="328" height="270"><i>02</i><h3 data-t>Real-time 3D model</h3><p data-t>We rebuild the hull, decks and interior as a model made for Unreal Engine 5.</p></li>
+    <li class="rv"><img src="assets/img/yacht-step-config.webp" alt="Yacht on the sea with three hull colour options" loading="lazy" width="324" height="324"><i>03</i><h3 data-t>Finishes and options</h3><p data-t>Hull colours, materials, glass tint, lighting and time of day are set up as live options.</p></li>
+    <li class="rv"><img src="assets/img/yacht-step-vr.webp" alt="A man wearing a VR headset steering at the yacht helm" loading="lazy" width="314" height="338"><i>04</i><h3 data-t>Simulation and VR</h3><p data-t>We add the ocean and yacht physics, the helm controls and the VR mode, then test it on your hardware.</p></li>
+  </ol>
+</section>
+
+<!-- ============ SIMULATION ============ -->
+<section class="y-band" id="simulation">
+  <img src="assets/img/yacht-1.webp" alt="" loading="lazy" width="1600" height="900">
+  <div class="y-band-in wrap">
+    <div class="y-head">
+      <p class="eyebrow rv" data-t>Simulation</p>
+      <h2 class="y-h2 rv" data-t>Real physics on a living ocean.</h2>
+      <p class="y-p rv" data-t>Every frame runs live. The sea, the hull and the instruments all respond to how you drive.</p>
+    </div>
+    <div class="y-grid3">
+      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0M2 15c2.500-2 4.500-2 7 0s4.500 2 7 0 4.500-2 6 0"/></svg><h3 data-t>Ocean and hull</h3><p data-t>Buoyancy along the hull and hydrodynamic drag. The yacht pitches, rolls and heels into turns, and the bow wave and wake grow with speed.</p></article>
+      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M12 10V3M13.700 13l6 3.500M10.300 13l-6 3.500"/></svg><h3 data-t>Propulsion and steering</h3><p data-t>Twin-screw thrust and a rudder. Throttle, steer, boost and all stop from the keyboard, with engine rpm shown for port and starboard.</p></article>
+      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><ellipse cx="12" cy="12" rx="8" ry="3.500"/><path d="M12 4v16"/></svg><h3 data-t>Gyroscopic stabiliser</h3><p data-t>A simulated marine gyro counters roll at anchor and underway. Switch it on and off from the overview panel and feel the difference in the swell.</p></article>
+      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><h3 data-t>Weather and light</h3><p data-t>Set the time of day from the overview panel. Wind speed, wave height and local time are shown live in the Marine condition card.</p></article>
+      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a8 8 0 1116 0"/><path d="M12 17l4-5"/></svg><h3 data-t>Live telemetry</h3><p data-t>Speed, heading, distance and time to home, fuel, engine hours and a performance chart for the last 60 seconds.</p></article>
+      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3 data-t>Glass-cockpit helm</h3><p data-t>Helm screens show chart, speed, compass and engines. The wheel and the throttle levers move as you drive.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OVERVIEW PANEL ============ -->
+<section class="y-sec wrap" id="overview">
+  <div class="y-head">
+    <p class="eyebrow rv" data-t>Overview panel</p>
+    <h2 class="y-h2 rv" data-t>One panel for every system.</h2>
+    <p class="y-p rv" data-t>Press U or Tab while you drive to open it. Press again to close it and go back to the sea.</p>
+  </div>
+  <figure class="y-shot rv">
+    <button class="y-film-btn" type="button" data-video="assets/video/yacht-overview.mp4" aria-label="Play the overview panel clip">
+      <img src="assets/img/yacht-overview.webp" alt="The Yacht Overview panel: camera and option buttons, load, fuel and engine hours, vessel performance, live navigation, marine condition and systems status" loading="lazy" width="1880" height="826">
+      <span class="fp-play"><svg width="22" height="22" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg></span>
+    </button>
+    <figcaption class="y-cap" data-t>The overview panel in the demo yacht. Press play to watch it in use.</figcaption>
+  </figure>
+  <div class="y-cols">
+    <div class="rv">
+      <h3 data-t>Cameras and tours</h3>
+      <ul class="y-keys">
+        <li><span data-t>Helm view</span><kbd>H</kbd></li>
+        <li><span data-t>Chase camera</span><kbd>C</kbd></li>
+        <li><span data-t>Interior tour</span><kbd>I</kbd></li>
+        <li><span data-t>Full tour</span><kbd>T</kbd></li>
+        <li><span data-t>VR mode</span><kbd>V</kbd></li>
+      </ul>
+    </div>
+    <div class="rv">
+      <h3 data-t>Live options</h3>
+      <ul class="y-keys">
+        <li><span data-t>Hull paint</span><kbd>P</kbd></li>
+        <li><span data-t>Time of day</span><kbd>K</kbd></li>
+        <li><span data-t>Strip lights</span><kbd>L</kbd></li>
+        <li><span data-t>Screens</span><kbd>M</kbd></li>
+        <li><span data-t>Stabiliser</span><kbd>B</kbd></li>
+        <li><span data-t>Wave grid</span><kbd>G</kbd></li>
+        <li><span data-t>Window tint</span><kbd>slider</kbd></li>
+      </ul>
+    </div>
+    <div class="rv">
+      <h3 data-t>Readouts</h3>
+      <ul class="y-keys y-plain">
+        <li data-t>Load, fuel and engine hours</li>
+        <li data-t>Vessel performance, last 60 seconds</li>
+        <li data-t>Live navigation: speed, heading and distance</li>
+        <li data-t>Marine condition: wind, waves and rudder</li>
+        <li data-t>Systems status: engines, lights and cinema</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTERIOR ============ -->
+<section class="y-sec wrap" id="interior">
+  <div class="y-head">
+    <p class="eyebrow rv" data-t>Interior</p>
+    <h2 class="y-h2 rv" data-t>Walk every deck.</h2>
+    <p class="y-p rv" data-t>Walk the salon, lounge and flybridge in teak, walnut and leather, with cabin lighting by day and night and working TV screens. Take the guided interior tour, or a cinematic tour around the yacht while it cruises on autopilot.</p>
+  </div>
+  <div class="y-gal">
+    <figure class="a rv"><img src="assets/img/yacht-salon.webp" alt="Salon with black marble floor and the helm at the far end" loading="lazy" width="1600" height="900"><figcaption data-t>Salon</figcaption></figure>
+    <figure class="rv"><img src="assets/img/yacht-lounge.webp" alt="Curved bouclé sofa and marble table beside walnut panelling" loading="lazy" width="1600" height="900"><figcaption data-t>Lounge</figcaption></figure>
+    <figure class="rv"><img src="assets/img/yacht-6.webp" alt="Flybridge seating around a table on teak decking" loading="lazy" width="1600" height="900"><figcaption data-t>Flybridge</figcaption></figure>
+    <figure class="rv"><img src="assets/img/yacht-3.webp" alt="White leather sofa in the salon with the aft deck beyond" loading="lazy" width="1600" height="900"><figcaption data-t>Salon seating</figcaption></figure>
+    <figure class="rv"><img src="assets/img/yacht-tv.webp" alt="Large wall screen in the salon showing a yacht at sea" loading="lazy" width="1600" height="900"><figcaption data-t>Cinema screen</figcaption></figure>
+    <figure class="rv"><img src="assets/img/yacht-helm.webp" alt="Helm with a wide glass-cockpit display and two throttle levers" loading="lazy" width="1600" height="900"><figcaption data-t>Helm</figcaption></figure>
+  </div>
+  <p class="y-note" data-t>Concept visuals from the InspiraXR yacht brochure.</p>
+</section>
+
+<!-- ============ VR ============ -->
+<section class="y-sec wrap" id="vr">
+  <div class="y-split y-vr">
+    <div class="y-vr-img rv"><img src="assets/img/yacht-vr-helm.webp" alt="The yacht helm seen from the captain's seat" loading="lazy" width="1600" height="900"></div>
+    <div>
+      <p class="eyebrow rv" data-t>VR mode · Meta Quest</p>
+      <h2 class="y-h2 rv" data-t>Stand at the helm.</h2>
+      <p class="y-p rv" data-t>Connect a Meta Quest with Link or Air Link and put it on. The experience opens at the helm seat at true human scale.</p>
+      <ul class="y-list rv">
+        <li data-t>Steer with the left stick</li>
+        <li data-t>Drive with the triggers</li>
+        <li data-t>Change seat between helm, bow, swim platform and salon</li>
+      </ul>
+      <p class="y-note rv" data-t>Meta Quest is a trademark of Meta Platforms, Inc.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHO IT IS FOR ============ -->
+<section class="y-sec wrap" id="use">
+  <div class="y-head">
+    <p class="eyebrow rv" data-t>Who it is for</p>
+    <h2 class="y-h2 rv" data-t>Where yacht XR is used.</h2>
+  </div>
+  <div class="y-grid4">
+    <article class="y-card rv"><h3 data-t>Builders and shipyards</h3><p data-t>Let buyers drive and walk the yacht before it is built, and change hull colour, finishes and lighting in front of the owner.</p></article>
+    <article class="y-card rv"><h3 data-t>Designers and naval architects</h3><p data-t>Review the deck layout, the interior and the helm at full scale in VR before you commit to the build.</p></article>
+    <article class="y-card rv"><h3 data-t>Brokers, dealers and show teams</h3><p data-t>Run the yacht at boat shows, in sales suites and in showrooms without moving a yacht.</p></article>
+    <article class="y-card rv"><h3 data-t>Crew and operators</h3><p data-t>Get familiar with the controls, the stabiliser and how the yacht responds to the sea, in a safe and repeatable setting.</p></article>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="y-sec wrap" id="services">
+  <div class="y-head">
+    <p class="eyebrow rv" data-t>Services</p>
+    <h2 class="y-h2 rv" data-t>What we build for you.</h2>
+    <p class="y-p rv" data-t>Every package is tailored to your yacht, your audience and your hardware.</p>
+  </div>
+  <div class="y-grid3">
+    <article class="y-card rv"><i>01</i><h3 data-t>Custom yacht XR</h3><p data-t>Your yacht from plans or CAD, rebuilt as a photoreal real-time experience.</p></article>
+    <article class="y-card rv"><i>02</i><h3 data-t>VR sea trials</h3><p data-t>Clients take the helm on Meta Quest before the yacht is built.</p></article>
+    <article class="y-card rv"><i>03</i><h3 data-t>Interactive configurators</h3><p data-t>Hull colours, materials and interiors, changed live in front of the owner.</p></article>
+    <article class="y-card rv"><i>04</i><h3 data-t>Physics and helm training</h3><p data-t>Real ocean physics and stabiliser behaviour for crew and control familiarisation.</p></article>
+    <article class="y-card rv"><i>05</i><h3 data-t>Visualisation and films</h3><p data-t>Real-time renders, walkthroughs and promo films from the same model.</p></article>
+    <article class="y-card rv"><i>06</i><h3 data-t>Shows and showrooms</h3><p data-t>Ready-to-run setups for boat shows, sales suites and exhibitions.</p></article>
+  </div>
+</section>
+
+<!-- ============ CONTROLS ============ -->
+<section class="y-sec wrap" id="controls">
+  <div class="y-head">
+    <p class="eyebrow rv" data-t>Quick controls</p>
+    <h2 class="y-h2 rv" data-t>Keyboard controls in the desktop version.</h2>
+  </div>
+  <ul class="y-ctl">
+    <li class="rv"><span><kbd>W</kbd><kbd>S</kbd></span><b data-t>Throttle</b></li>
+    <li class="rv"><span><kbd>A</kbd><kbd>D</kbd></span><b data-t>Steer</b></li>
+    <li class="rv"><span><kbd>Shift</kbd></span><b data-t>Boost</b></li>
+    <li class="rv"><span><kbd>X</kbd></span><b data-t>All stop</b></li>
+    <li class="rv"><span><kbd>B</kbd></span><b data-t>Stabiliser</b></li>
+    <li class="rv"><span><kbd>U</kbd><kbd>Tab</kbd></span><b data-t>Overview panel</b></li>
+    <li class="rv"><span><kbd>F</kbd></span><b data-t>Helm / walk</b></li>
+    <li class="rv"><span><kbd>I</kbd></span><b data-t>Interior tour</b></li>
+    <li class="rv"><span><kbd>T</kbd></span><b data-t>Cinematic tour</b></li>
+    <li class="rv"><span><kbd>C</kbd></span><b data-t>Camera</b></li>
+    <li class="rv"><span><kbd>V</kbd></span><b data-t>VR mode</b></li>
+    <li class="rv"><span><kbd>Esc</kbd></span><b data-t>Exit</b></li>
+  </ul>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="y-sec wrap" id="faq">
+  <div class="y-head">
+    <p class="eyebrow rv" data-t>Questions</p>
+    <h2 class="y-h2 rv" data-t>Common questions.</h2>
+  </div>
+  <div class="y-faq rv">
+    <details><summary data-t>Do my clients need a VR headset?</summary><p data-t>No. The application runs on a desktop with keyboard controls. VR is optional and uses a Meta Quest connected with Link or Air Link.</p></details>
+    <details><summary data-t>Is this a video or a real simulation?</summary><p data-t>It is a live simulation. Every frame is rendered in real time in Unreal Engine 5, and the yacht is a rigid body that responds to the sea and to how you drive.</p></details>
+    <details><summary data-t>Can you build our own yacht?</summary><p data-t>Yes. We rebuild your yacht from plans or CAD as a photoreal real-time experience, including its interior and helm.</p></details>
+    <details><summary data-t>Can buyers change colours and finishes?</summary><p data-t>Yes. In the demo yacht you can change the hull paint, window tint, time of day and strip lighting live. For your yacht we set up the hull colours, materials and interiors you want to offer.</p></details>
+    <details><summary data-t>Can we use it at a boat show or in a showroom?</summary><p data-t>Yes. We prepare ready-to-run setups for boat shows, sales suites and exhibitions, tailored to your hardware.</p></details>
+    <details><summary data-t>Can it be used for crew training?</summary><p data-t>It can be used to familiarise crew with the controls, using real ocean physics and stabiliser behaviour. It is a familiarisation tool, not a certified training simulator.</p></details>
+    <details><summary data-t>What do you need from us to start?</summary><p data-t>Your plans or CAD model, who will use the experience (buyers, crew or visitors) and the hardware you want to run it on.</p></details>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="y-sec wrap" id="contact">
+  <div class="y-cta rv">
+    <img src="assets/img/yacht-logo-chrome.webp" alt="InspiraXR" width="230" height="170" loading="lazy">
+    <div>
+      <h2 class="y-h2" data-t>Let's build your yacht XR experience.</h2>
+      <p class="y-p" data-t>Tell us about your yacht and the experience you have in mind: your plans or CAD, who will use it, and the hardware you want to run it on.</p>
+      <div class="y-actions">
+        <a class="hbtn s" href="mailto:info@iverseai.com?subject=Yacht%20XR%20enquiry" data-t>Email us</a>
+        <a class="hbtn o" href="index.html#contact" data-t>Open the contact form</a>
+        <a class="hbtn o" href="assets/brochure/InspiraXR_Yacht_Brochure.pdf" download data-t>Download brochure</a>
+      </div>
+      <p class="y-note">info@iverseai.com</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-in">
+    <a class="brand" href="index.html" aria-label="InspiraXR, home"><img class="brand-mark" src="assets/img/logo-mark-white.webp" alt="" width="36" height="40"><img class="brand-word" src="assets/img/logo-word-white.webp" alt="InspiraXR" width="120" height="26"></a>
+    <p data-t>Immersive yacht experiences.</p>
+    <p class="fine"><a href="index.html" data-t>Back to InspiraXR</a> · <span data-t>© 2026 InspiraXR. All rights reserved.</span></p>
+  </div>
+</footer>
+
+<!-- ============ VIDEO PLAYER ============ -->
+<div class="fp-lb" id="fpLb" role="dialog" aria-modal="true" aria-label="Video" hidden>
+  <button class="fp-x" id="fpLbClose" type="button" aria-label="Close video"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  <video id="fpLbVid" controls playsinline preload="none"></video>
+</div>
+
+<script type="module" src="yacht.js?v=1"></script>
+</body>
+</html>

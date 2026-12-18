@@ -98,7 +98,7 @@ export const ES = {
 /* contact */
 "Let’s create something <em>extraordinary</em>.": "Creemos algo <em>extraordinario</em>.",
 "Have a space, story or idea you want to bring to life? Let’s explore how immersive technology can transform your vision.": "¿Tienes un espacio, una historia o una idea que quieras hacer realidad? Exploremos cómo la tecnología inmersiva puede transformar tu visión.",
-"Email": "Correo", "Phone": "Teléfono", "Studio": "Estudio", "Marbella, Málaga, Spain": "Marbella, Málaga, España",
+"Email": "Correo", "Phone": "Teléfono", "Studio": "Estudio", "Barcelona, Spain": "Barcelona, España",
 "Full name": "Nombre completo", "Email address": "Correo electrónico", "Company / organization": "Empresa / organización", "Project category": "Categoría del proyecto", "Project description": "Descripción del proyecto",
 "I agree that InspiraXR may use these details to reply to my enquiry.": "Acepto que InspiraXR use estos datos para responder a mi consulta.",
 "Submit inquiry": "Enviar consulta", "Choose a category": "Elige una categoría", "Something else": "Otra cosa",

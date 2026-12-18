@@ -141,3 +141,5 @@ kbd{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 
 .y-vr-img img{height:auto;aspect-ratio:16/9;object-fit:cover}
 .y-gal img{height:100%}
 .y-band>img{height:100%}
+.y-vr-img{align-self:center}
+.y-vr-img img{width:100%!important;height:auto!important;aspect-ratio:16/9;object-fit:cover}

@@ -135,3 +135,9 @@ kbd{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 
 @media(max-width:760px){.y-cta{grid-template-columns:1fr}.y-cta>img{width:150px}}
 
 .footer .fine a{text-decoration:underline;text-underline-offset:3px}
+
+/* images keep their real proportions (width/height attrs must not force a height) */
+.y-film-btn img,.y-shot img,.y-vr-img img,.y-cta>img,.y-steps img{height:auto}
+.y-vr-img img{height:auto;aspect-ratio:16/9;object-fit:cover}
+.y-gal img{height:100%}
+.y-band>img{height:100%}

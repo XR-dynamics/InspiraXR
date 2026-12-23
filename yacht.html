@@ -17,7 +17,7 @@
 <link rel="preload" href="assets/fonts/manrope-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/img/yacht-hero-poster.jpg" fetchpriority="high">
 <link rel="stylesheet" href="style.css?v=3">
-<link rel="stylesheet" href="yacht.css?v=2">
+<link rel="stylesheet" href="yacht.css?v=3">
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body class="yacht">
@@ -61,7 +61,7 @@
       <h1 data-t>Immersive yacht experiences</h1>
       <p class="y-lede" data-t>We rebuild your yacht from plans or CAD as a real-time experience. Clients drive it on a simulated ocean, walk its interior, change its finishes and take the helm in VR on Meta Quest, before the yacht is built.</p>
       <div class="y-actions">
-        <button class="hbtn s" type="button" data-video="assets/video/yacht-720.mp4"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span data-t>Watch the software</span></button>
+        <button class="hbtn s" type="button" data-video="assets/video/yacht-film-720.mp4"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span data-t>Watch the software</span></button>
         <a class="hbtn o" href="#contact" data-t>Free trial experience</a>
         <a class="hbtn o" href="assets/brochure/InspiraXR_Yacht_Brochure.pdf" download data-t>Download brochure</a>
       </div>
@@ -88,11 +88,12 @@
   </div>
 
   <figure class="y-film rv">
-    <button class="y-film-btn" type="button" data-video="assets/video/yacht-720.mp4" aria-label="Play the software film">
+    <button class="y-film-btn" type="button" data-video="assets/video/yacht-film-720.mp4" aria-label="Play the software film">
       <img src="assets/img/yacht-film-poster.jpg" alt="The InspiraXR Yacht software running, with the yacht cruising on the open sea" loading="lazy" width="1280" height="720">
       <span class="fp-play"><svg width="22" height="22" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg></span>
     </button>
-    <figcaption class="y-cap" data-t>Software film, 90 seconds: driving, the overview panel, the tours and the hull.</figcaption>
+    <figcaption class="y-cap" data-t>Software film, 90 seconds: take the helm, the physics, the glass-cockpit helm, the interior and XR mode.</figcaption>
+    <p class="y-note" data-t>No part of the simulation footage in this film is generated using AI. Purely physics engine.</p>
   </figure>
 </section>
 
@@ -121,12 +122,15 @@
       <p class="y-p rv" data-t>Every frame runs live. The sea, the hull and the instruments all respond to how you drive.</p>
     </div>
     <div class="y-grid3">
-      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0M2 15c2.500-2 4.500-2 7 0s4.500 2 7 0 4.500-2 6 0"/></svg><h3 data-t>Ocean and hull</h3><p data-t>Buoyancy along the hull and hydrodynamic drag. The yacht pitches, rolls and heels into turns, and the bow wave and wake grow with speed.</p></article>
+      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9c2.5-2 4.5-2 7 0s4.5 2 7 0 4.5-2 6 0M2 15c2.500-2 4.500-2 7 0s4.500 2 7 0 4.500-2 6 0"/></svg><h3 data-t>Ocean and hull</h3><p data-t>The yacht is a true rigid body, not an animation. Buoyancy along the hull, hydrodynamic drag, thrust and wind act on it. It pitches, rolls and heels into turns, and the bow wave and wake grow with speed.</p></article>
       <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M12 10V3M13.700 13l6 3.500M10.300 13l-6 3.500"/></svg><h3 data-t>Propulsion and steering</h3><p data-t>Twin-screw thrust and a rudder. Throttle, steer, boost and all stop from the keyboard, with engine rpm shown for port and starboard.</p></article>
       <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><ellipse cx="12" cy="12" rx="8" ry="3.500"/><path d="M12 4v16"/></svg><h3 data-t>Gyroscopic stabiliser</h3><p data-t>A simulated marine gyro counters roll at anchor and underway. Switch it on and off from the overview panel and feel the difference in the swell.</p></article>
-      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><h3 data-t>Weather and light</h3><p data-t>Set the time of day from the overview panel. Wind speed, wave height and local time are shown live in the Marine condition card.</p></article>
+      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg><h3 data-t>Weather and light</h3><p data-t>Sky, light and sea change around you in real time. Set the time of day from the overview panel, and see wind speed, wave height and local time live in the Marine condition card.</p></article>
       <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17a8 8 0 1116 0"/><path d="M12 17l4-5"/></svg><h3 data-t>Live telemetry</h3><p data-t>Speed, heading, distance and time to home, fuel, engine hours and a performance chart for the last 60 seconds.</p></article>
-      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3 data-t>Glass-cockpit helm</h3><p data-t>Helm screens show chart, speed, compass and engines. The wheel and the throttle levers move as you drive.</p></article>
+      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><h3 data-t>Glass-cockpit helm</h3><p data-t>Live helm screens show the chart, the stern camera and the climate controls, with speed, compass and engines on the dials. The wheel and the throttle levers move as you drive.</p></article>
+      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l6-6M9 15l8-8a3 3 0 014 4l-8 8M14 6l4 4"/></svg><h3 data-t>Change the finish live</h3><p data-t>Floors, joinery and upholstery change live, in front of the owner.</p></article>
+      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13a4 4 0 014-4h10a4 4 0 014 4v2a2 2 0 01-2 2h-2.500l-1.500-2h-6l-1.500 2H5a2 2 0 01-2-2z"/></svg><h3 data-t>XR mode</h3><p data-t>Look around the yacht at true human scale on Meta Quest.</p></article>
+      <article class="y-card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg><h3 data-t>Every input answers</h3><p data-t>Twin-screw thrust, rudder and wind are all simulated, so the yacht reacts to every move at the helm.</p></article>
     </div>
   </div>
 </section>
@@ -186,7 +190,7 @@
   <div class="y-head">
     <p class="eyebrow rv" data-t>Interior</p>
     <h2 class="y-h2 rv" data-t>Walk every deck.</h2>
-    <p class="y-p rv" data-t>Walk the salon, lounge and flybridge in teak, walnut and leather, with cabin lighting by day and night and working TV screens. Take the guided interior tour, or a cinematic tour around the yacht while it cruises on autopilot.</p>
+    <p class="y-p rv" data-t>Walk the salon, lounge and flybridge in teak, walnut and leather, with cabin lighting by day and night and working TV screens. Change the finish live, with floors, joinery and upholstery switched in front of the owner. Take the guided interior tour, or a cinematic tour around the yacht while it cruises on autopilot.</p>
   </div>
   <div class="y-gal">
     <figure class="a rv"><img src="assets/img/yacht-salon.webp" alt="Salon with black marble floor and the helm at the far end" loading="lazy" ><figcaption data-t>Salon</figcaption></figure>
@@ -320,6 +324,6 @@
   <video id="fpLbVid" controls playsinline preload="none"></video>
 </div>
 
-<script type="module" src="yacht.js?v=2"></script>
+<script type="module" src="yacht.js?v=3"></script>
 </body>
 </html>
